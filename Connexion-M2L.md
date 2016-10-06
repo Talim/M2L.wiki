@@ -8,3 +8,6 @@
 ip : `freesio.lyc-bonaparte.fr`
 port : `15211`
 sid : `xe`
+
+##Oracle
+mdp : `sio`
