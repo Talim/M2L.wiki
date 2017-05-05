@@ -10,4 +10,4 @@ port : `15211`
 sid : `xe`
 
 ##Oracle
-mdp : `sio`
+mdp : `slam`
